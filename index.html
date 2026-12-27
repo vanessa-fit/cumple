@@ -125,7 +125,7 @@ const PARTY=new Date(2027,0,24);
 const DATA=[
  ['Piel bonita',[['Mascarillas','Mascarillas faciales','mpk','mpk mled'],['Skincare','Skincare','mset','mset'],['Parches','Parches de ojeras','jcl','jopen jcl']]],
  ['Maquillaje',[['Glosses','Glosses','lall','lall'],['Blushes','Blushes','bhea','bhea bhud bny1 bny2 btoo bdio'],['Polvo','Polvo de hadas','hgol','hgol hsil hlav'],['Maquillaje','Maquillaje','o1','o4 o1 o2 o3']]],
- ['Aromas',[['Perfumes','Perfumes','pggp','plib pggp pcha pblo pggb pbur pali ppra pred pval pkil pxs'],['Splash','Splash','ssol','ssol sall'],['Antibacterial','Antibacterial','aall2','aall2']]],
+ ['Aromas',[['Perfumes','Perfumes','pcha','plib pcha pggp pblo pggb pbur pali ppra pred pval pkil pxs'],['Splash','Splash','ssol','ssol sall'],['Antibacterial','Antibacterial','aall2','aall2']]],
  ['Accesorios',[['Carteras','Carteras','wleo','wcam wpol wleo wcro wbuc wcor'],['Lentes','Lentes','l5','l1 l3 l5 l2 l4 l6 l7'],['Ganchos','Ganchos para cabello','gfl1','gfl1 gcla gbut gwhi gfur ggold gmau gfl2'],['Coolers','Coolers','cowa','c2 c4 c3 cowa c6']]]];
 const $=i=>document.getElementById(i),src=n=>`img/${n}.webp`,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const G=DATA.flatMap(([c,l])=>l.map(g=>({cat:c,short:g[0],name:g[1],main:g[2],pics:g[3].split(' ')})));
